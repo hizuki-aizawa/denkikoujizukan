@@ -1,5 +1,7 @@
-# 電気工事図鑑｜第二種電気工事士 過去問道場
+# 電気工事図鑑（旧URLの転送専用）
 
-無料の静的練習サイト。オリジナル28問、公式PDF参照3問。進捗・誤答・お気に入りはブラウザに保存。公式問題は原本リンク参照。
+2026-12-29 に専用GitHub Organizationへ移転しました。今後の教材・サイトの更新先は [denkikoujizukan/denkikoujizukan.github.io](https://github.com/denkikoujizukan/denkikoujizukan.github.io) のみです。
 
-GitHub Pages の main/root を使用。検索計測は URL プレフィックス、GA4 はユーザーが同意した場合のみ。QAは `?qa=1` で計測対象外。
+公開サイト：[電気工事図鑑 過去問道場](https://denkikoujizukan.github.io/)
+
+この旧リポジトリは既存リンクの互換性のため維持します。旧学習記録・解析同意は別オリジンのため新URLへ自動移行されません。
